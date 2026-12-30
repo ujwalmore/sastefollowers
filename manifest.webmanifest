@@ -1,0 +1,15 @@
+{
+  "name": "SasteFollowers — Instagram Growth",
+  "short_name": "SasteFollowers",
+  "description": "Real Instagram followers, likes, views & comments at the lowest prices.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#ec4899",
+  "icons": [
+    { "src": "/placeholder.svg", "sizes": "192x192", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/placeholder.svg", "sizes": "512x512", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
